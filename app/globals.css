@@ -25,6 +25,38 @@
   --color-input: var(--input);
   --color-border: var(--border);
   --color-destructive: var(--destructive);
+  --color-mm-canvas: var(--mm-canvas);
+  --color-mm-section: var(--mm-section);
+  --color-mm-surface: var(--mm-surface);
+  --color-mm-well: var(--mm-well);
+  --color-mm-tile: var(--mm-tile);
+  --color-mm-active: var(--mm-active);
+  --color-mm-divider: var(--mm-divider);
+  --color-mm-border: var(--mm-border);
+  --color-mm-border-strong: var(--mm-border-strong);
+  --color-mm-primary: var(--mm-primary);
+  --color-mm-primary-hover: var(--mm-primary-hover);
+  --color-mm-primary-active: var(--mm-primary-active);
+  --color-mm-primary-ink: var(--mm-primary-ink);
+  --color-mm-accent: var(--mm-accent);
+  --color-mm-ink: var(--mm-ink);
+  --color-mm-body: var(--mm-body);
+  --color-mm-muted: var(--mm-muted);
+  --color-mm-subtle: var(--mm-subtle);
+  --color-mm-footer: var(--mm-footer);
+  --color-mm-amber: var(--mm-amber);
+  --color-mm-pending-bg: var(--mm-pending-bg);
+  --color-mm-pending-border: var(--mm-pending-border);
+  --color-mm-pending-text: var(--mm-pending-text);
+  --color-mm-emerald: var(--mm-emerald);
+  --color-mm-accepted-bg: var(--mm-accepted-bg);
+  --color-mm-accepted-border: var(--mm-accepted-border);
+  --color-mm-accepted-text: var(--mm-accepted-text);
+  --color-mm-cyan: var(--mm-cyan);
+  --color-mm-live-bg: var(--mm-live-bg);
+  --color-mm-rose-bg: var(--mm-rose-bg);
+  --color-mm-rose-border: var(--mm-rose-border);
+  --color-mm-rose-text: var(--mm-rose-text);
   --color-accent-foreground: var(--accent-foreground);
   --color-accent: var(--accent);
   --color-muted-foreground: var(--muted-foreground);
@@ -115,6 +147,44 @@
   --sidebar-ring: #8fa654;
 }
 
+.landing-theme {
+  --mm-canvas: #090a08;
+  --mm-section: #0b0d09;
+  --mm-surface: #11140e;
+  --mm-well: #0d0f0b;
+  --mm-tile: #161b12;
+  --mm-active: #1b2116;
+  --mm-divider: #1e2419;
+  --mm-border: #242a1e;
+  --mm-border-strong: #3c4832;
+  --mm-primary: #8fa654;
+  --mm-primary-hover: #9eb660;
+  --mm-primary-active: #7f9449;
+  --mm-primary-ink: #0b0d08;
+  --mm-accent: #b7cc7e;
+  --mm-ink: #f2f0e8;
+  --mm-body: #c7cabf;
+  --mm-muted: #a8ab9e;
+  --mm-subtle: #8a8f80;
+  --mm-footer: #7e8475;
+  --mm-amber: #f59e0b;
+  --mm-pending-bg: #2b2517;
+  --mm-pending-border: #6b5528;
+  --mm-pending-text: #dfc47a;
+  --mm-emerald: #10b981;
+  --mm-accepted-bg: #14231f;
+  --mm-accepted-border: #265944;
+  --mm-accepted-text: #6ee7b7;
+  --mm-cyan: #22d3ee;
+  --mm-live-bg: #102127;
+  --mm-rose-bg: #231214;
+  --mm-rose-border: #61282d;
+  --mm-rose-text: #f4b8bc;
+  color-scheme: dark;
+  color: var(--mm-ink);
+  background-color: var(--mm-canvas);
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -141,4 +211,27 @@
   -webkit-text-fill-color: #f2f0e8 !important;
   caret-color: #9eb660;
   transition: background-color 5000s ease-in-out 0s;
+}
+
+.olive-scrollbar {
+  scrollbar-color: #5b7044 #11140e;
+  scrollbar-width: thin;
+}
+
+.olive-scrollbar::-webkit-scrollbar {
+  width: 0.5rem;
+}
+
+.olive-scrollbar::-webkit-scrollbar-track {
+  background: #11140e;
+}
+
+.olive-scrollbar::-webkit-scrollbar-thumb {
+  background: #5b7044;
+  border: 2px solid #11140e;
+  border-radius: 9999px;
+}
+
+.olive-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #8fa654;
 }
