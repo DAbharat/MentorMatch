@@ -2,7 +2,6 @@
 
 import React, { useCallback, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { DM_Sans } from "next/font/google";
 import { AlertCircle, RefreshCw } from "lucide-react";
 import { useAuth } from "@/hooks/useAuth";
 import { toast } from "sonner";
@@ -15,17 +14,12 @@ import RecentReviewsList from "@/components/analytics/RecentReviewsList";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
-
 function AnalyticsSkeleton() {
   return (
     <div
       role="status"
       aria-live="polite"
-      className={`min-h-screen bg-[#090a08] py-8 sm:py-10 ${DM_Sans_Font.className}`}
+      className="min-h-screen bg-[#090a08] py-8 sm:py-10"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-[#242a1e]">
@@ -102,7 +96,7 @@ export default function AnalyticsPage() {
   if (error || !data) {
     return (
       <div
-        className={`min-h-screen bg-[#090a08] flex items-center justify-center px-4 ${DM_Sans_Font.className}`}
+        className="min-h-screen bg-[#090a08] flex items-center justify-center px-4"
       >
         <div className="max-w-md w-full bg-[#11140e] border border-[#5d6a4f] rounded-2xl p-6 space-y-4">
           <div className="rounded-xl border border-[#8e3b42] bg-[#231214] p-4 flex items-start gap-2.5">
@@ -143,7 +137,7 @@ export default function AnalyticsPage() {
 
   return (
     <div
-      className={`min-h-screen bg-[#090a08] text-[#f2f0e8] selection:bg-[#8fa654]/30 selection:text-[#f2f0e8] py-8 sm:py-10 pb-16 ${DM_Sans_Font.className}`}
+      className="min-h-screen bg-[#090a08] text-[#f2f0e8] selection:bg-[#8fa654]/30 selection:text-[#f2f0e8] py-8 sm:py-10 pb-16"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 space-y-6">
         {/* Workbench Header */}

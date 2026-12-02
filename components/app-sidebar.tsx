@@ -23,13 +23,7 @@ import {
   Search,
 } from "lucide-react";
 import Link from "next/link";
-import { DM_Sans } from "next/font/google";
 import { usePathname } from "next/navigation";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 interface NavItem {
   title: string;
@@ -123,7 +117,7 @@ export function AppSidebar() {
   return (
     <Sidebar
       collapsible="icon"
-      className={`top-14 bottom-0 h-[calc(100svh-3.5rem)] border-sidebar-border md:top-16 md:h-[calc(100svh-4rem)] ${DM_Sans_Font.className}`}
+      className="top-14 bottom-0 h-[calc(100svh-3.5rem)] border-sidebar-border md:top-16 md:h-[calc(100svh-4rem)]"
     >
       <SidebarHeader className="flex h-14 shrink-0 justify-center border-b border-[#242a1e] bg-sidebar px-3.5 md:hidden">
         <Link

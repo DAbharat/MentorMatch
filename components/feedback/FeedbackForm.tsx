@@ -5,12 +5,6 @@ import { Card } from '../ui/card'
 import { Separator } from '../ui/separator'
 import { Button } from '../retroui/Button'
 import { Label } from '../ui/label'
-import { DM_Sans } from 'next/font/google'
-
-const DM_Sans_Font = DM_Sans({
-    weight: ["400", "500", "700"],
-    subsets: ["latin"],
-})
 
 type FeddbackFormProps = {
     id: string;
@@ -54,8 +48,8 @@ export default function FeedbackForm({
     }
 
     const containerClass = isModal 
-        ? `${DM_Sans_Font.className}` 
-        : `${DM_Sans_Font.className} min-h-screen flex items-center justify-center px-4 py-8`
+        ? "" 
+        : "min-h-screen flex items-center justify-center px-4 py-8"
 
     const cardContainerClass = isModal
         ? "w-full"

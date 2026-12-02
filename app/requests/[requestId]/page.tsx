@@ -3,16 +3,9 @@
 import RequestSidebarForm from '@/components/Request-Sidebar/RequestSidebarForm'
 import { getMentorshipRequestById } from '@/services/mentorship-request.service'
 import React, { useEffect, useState, use } from 'react'
-import { DM_Sans } from "next/font/google"
 import { Separator } from '@/components/ui/separator'
 import { Button } from '@/components/ui/button'
 import Link from 'next/link'
-
-
-const DM_Sans_Font = DM_Sans({
-    weight: ["400", "500", "700"],
-    subsets: ["latin"],
-})
 
 type RequestId = {
     id: string
@@ -60,13 +53,13 @@ export default function RequestIdPage({ params }: { params: Promise<{ requestId:
     }, [requestId, retryCount])
 
     if (isLoading) return (
-        <div className={`${DM_Sans_Font.className} flex min-h-40 items-center justify-center bg-[#090a08] px-4`} role="status" aria-live="polite">
+        <div className="flex min-h-40 items-center justify-center bg-[#090a08] px-4" role="status" aria-live="polite">
             <p className="text-sm text-[#a8ab9e]">Loading request details...</p>
         </div>
     )
 
     if (error) return (
-        <main className={`${DM_Sans_Font.className} min-h-screen bg-[#090a08] px-4 py-10`}>
+        <main className="min-h-screen bg-[#090a08] px-4 py-10">
             <section className="mx-auto max-w-3xl rounded-2xl border border-[#61282d] bg-[#231214] p-5 sm:p-6" role="alert">
                 <h1 className="text-lg font-semibold text-[#f4b8bc]">Request details could not be loaded</h1>
                 <p className="mt-2 text-sm leading-relaxed text-[#f4b8bc]">{error}</p>
@@ -87,7 +80,7 @@ export default function RequestIdPage({ params }: { params: Promise<{ requestId:
     )
 
     if (!request) return (
-        <main className={`${DM_Sans_Font.className} min-h-screen bg-[#090a08] px-4 py-10`}>
+        <main className="min-h-screen bg-[#090a08] px-4 py-10">
             <section className="mx-auto max-w-3xl rounded-2xl border border-[#242a1e] bg-[#11140e] p-5 sm:p-6">
                 <h1 className="text-lg font-semibold text-[#f2f0e8]">Request not found</h1>
                 <p className="mt-2 text-sm text-[#a8ab9e]">This request may have been removed or is no longer available.</p>
@@ -99,7 +92,7 @@ export default function RequestIdPage({ params }: { params: Promise<{ requestId:
     )
 
     return (
-        <main className={`${DM_Sans_Font.className} min-h-screen bg-[#090a08] pt-6 md:pt-8`}>
+        <main className="min-h-screen bg-[#090a08] pt-6 md:pt-8">
 
             {/* Centered Header */}
             <div className="max-w-3xl mx-auto px-4">

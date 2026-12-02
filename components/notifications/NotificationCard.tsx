@@ -17,7 +17,6 @@ import {
   Video,
   XCircle,
 } from "lucide-react";
-import { DM_Sans } from "next/font/google";
 import { Button } from "../ui/button";
 import {
   AlertDialog,
@@ -41,11 +40,6 @@ import {
   deleteNotificationById,
   markSingleNotificationAsRead,
 } from "@/services/notification.service";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 type NotificationCardProps = {
   id: string;
@@ -283,7 +277,7 @@ export default function NotificationCard({
 
   return (
     <article
-      className={`${DM_Sans_Font.className} relative px-4 sm:px-6 py-4 sm:py-5 transition-colors motion-reduce:transition-none ${!isRead
+      className={`relative px-4 sm:px-6 py-4 sm:py-5 transition-colors motion-reduce:transition-none ${!isRead
           ? "bg-[#141911] hover:bg-[#171d14]"
           : "bg-[#11140e] hover:bg-[#141811]"
         }`}

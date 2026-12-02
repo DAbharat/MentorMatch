@@ -2,12 +2,6 @@
 
 import React from "react";
 import { Star } from "lucide-react";
-import { DM_Sans } from "next/font/google";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 type Feedback = {
   id: string;
@@ -31,7 +25,7 @@ type ProfileFeedbackProps = {
 export default function ProfileFeedback({ feedbacks }: ProfileFeedbackProps) {
   if (!feedbacks || feedbacks.length === 0) {
     return (
-      <div className={`py-4 ${DM_Sans_Font.className}`}>
+      <div className="py-4">
         <p className="text-sm font-medium text-[#f2f0e8]">No reviews yet</p>
         <p className="text-sm text-[#8a8f80] mt-1">
           Feedback from completed mentorship sessions will appear here.
@@ -52,7 +46,7 @@ export default function ProfileFeedback({ feedbacks }: ProfileFeedbackProps) {
 
   return (
     <div
-      className={`w-full max-w-3xl divide-y divide-[#1e2419] ${DM_Sans_Font.className}`}
+      className="w-full max-w-3xl divide-y divide-[#1e2419]"
     >
       {feedbacks.map((fb) => (
         <article key={fb.id} className="py-5 first:pt-0">
