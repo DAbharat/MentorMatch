@@ -156,7 +156,7 @@
   --mm-active: #1b2116;
   --mm-divider: #1e2419;
   --mm-border: #242a1e;
-  --mm-border-strong: #3c4832;
+  --mm-border-strong: #5d6a4f;
   --mm-primary: #8fa654;
   --mm-primary-hover: #9eb660;
   --mm-primary-active: #7f9449;
@@ -234,4 +234,27 @@
 
 .olive-scrollbar::-webkit-scrollbar-thumb:hover {
   background: #8fa654;
+}
+
+@keyframes mm-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.mm-marquee-track {
+  animation: mm-marquee 32s linear infinite;
+}
+
+.mm-marquee-paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mm-marquee-track {
+    animation: none;
+  }
 }
