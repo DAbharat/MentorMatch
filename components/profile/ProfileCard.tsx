@@ -2,13 +2,7 @@
 
 import React from "react";
 import { Card } from "../ui/card";
-import { DM_Sans } from "next/font/google";
 import { ArrowUpRight, Star } from "lucide-react";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 type ProfileCardProps = {
   skillsOffered: string[];
@@ -30,7 +24,7 @@ export default function ProfileCard({
 
   return (
     <Card
-      className={`bg-[#11140e] border-[#242a1e] hover:border-[#3c4832] transition-colors px-4 py-4 max-w-4xl w-full mx-auto rounded-2xl shadow-none ${DM_Sans_Font.className} cursor-pointer group`}
+      className="bg-[#11140e] border-[#242a1e] hover:border-[#3c4832] transition-colors px-4 py-4 max-w-4xl w-full mx-auto rounded-2xl shadow-none cursor-pointer group"
       onClick={onClick}
     >
       <div className="flex items-center gap-3.5">

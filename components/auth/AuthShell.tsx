@@ -12,15 +12,9 @@ import {
   Users,
   Video,
 } from "lucide-react";
-import { DM_Sans } from "next/font/google";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 export const authInputClassName =
   "auth-input h-11 rounded-xl bg-[#0d0f0b] border-[#283022] text-[#f2f0e8] placeholder:text-[#787d6f] caret-[#9eb660] hover:border-[#3c4832] focus-visible:border-[#8fa654] focus-visible:ring-2 focus-visible:ring-[#8fa654]/25 transition-colors text-sm";
@@ -69,7 +63,7 @@ export function AuthShell({
     <div
       className={`min-h-screen bg-[#090a08] text-[#f2f0e8] selection:bg-[#8fa654]/30 selection:text-[#f2f0e8] flex flex-col justify-between ${
         isCompact ? "px-4 py-3.5 sm:px-8 sm:py-4" : "px-4 py-6 sm:px-8 sm:py-8"
-      } ${DM_Sans_Font.className}`}
+      }`}
     >
       {/* Subtle olive radial atmosphere at the top edge, no heavy chrome */}
       <div

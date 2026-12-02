@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { Bell, ChevronDown, MessageCircleMore, User2 } from "lucide-react";
-import { DM_Sans } from "next/font/google";
 import { useRouter, usePathname } from "next/navigation";
 import { SidebarTrigger } from "@/components/ui/sidebar";
 import SearchBar from "../search/search";
@@ -31,11 +30,6 @@ import {
 import { logout } from "@/services/account.service";
 import { useAuth } from "@/hooks/useAuth";
 import { Spinner } from "../ui/spinner";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 export default function Navbar() {
   const router = useRouter();
@@ -119,7 +113,7 @@ export default function Navbar() {
   return (
     <nav
       aria-label="Top navigation"
-      className={`${DM_Sans_Font.className} fixed inset-x-0 top-0 z-50 border-b border-[#242a1e] bg-[#11140e] text-[#f2f0e8] selection:bg-[#8fa654]/30 selection:text-[#f2f0e8]`}
+      className="fixed inset-x-0 top-0 z-50 border-b border-[#242a1e] bg-[#11140e] text-[#f2f0e8] selection:bg-[#8fa654]/30 selection:text-[#f2f0e8]"
     >
       <div className="grid h-14 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 px-3 sm:h-16 sm:gap-4 sm:px-5 lg:px-7">
         <div className="flex min-w-0 items-center gap-2 sm:gap-3">

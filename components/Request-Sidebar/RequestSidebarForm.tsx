@@ -10,13 +10,6 @@ import { useRouter } from "next/navigation"
 import { Button } from "../ui/button"
 import Link from "next/link"
 import { AlertDialog, AlertDialogAction, AlertDialogCancel, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger } from "../ui/alert-dialog"
-import { DM_Sans } from "next/font/google"
-
-
-const DM_Sans_Font = DM_Sans({
-    weight: ["400", "500", "700"],
-    subsets: ["latin"],
-})
 
 type RequestSidebarFormProps = {
     id: string
@@ -129,7 +122,7 @@ export default function RequestSidebarForm({
             <Separator className="bg-[#242a1e]" />
 
             {/* Action Buttons */}
-            <div className={`flex flex-col gap-3 px-5 py-5 sm:flex-row sm:px-6 ${DM_Sans_Font.className}`}>
+            <div className="flex flex-col gap-3 px-5 py-5 sm:flex-row sm:px-6">
                 <AlertDialog>
                     <AlertDialogTrigger asChild>
                         <Button

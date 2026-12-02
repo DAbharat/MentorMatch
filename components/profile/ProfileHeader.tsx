@@ -4,7 +4,6 @@ import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { toast } from "sonner";
 import { Loader2, MessageCircleMore, Pencil, Send } from "lucide-react";
-import { DM_Sans } from "next/font/google";
 import { Button } from "../ui/button";
 import {
   Sheet,
@@ -21,11 +20,6 @@ import { updateMyProfile } from "@/services/profile.service";
 import { AxiosError } from "axios";
 import { ApiResponse } from "@/types/ApiResponse";
 import { useAuth } from "@/hooks/useAuth";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 type Skills = {
   id: string;
@@ -154,7 +148,7 @@ export default function ProfileHeader({
 
   return (
     <div
-      className={`w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10 ${DM_Sans_Font.className}`}
+      className="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-10"
     >
       <header className="rounded-2xl border border-[#242a1e] bg-[#11140e] p-5 sm:p-7">
         <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between sm:gap-8">
@@ -289,7 +283,7 @@ export default function ProfileHeader({
       {userId && isOwner && (
         <Sheet open={isEditSheetOpen} onOpenChange={setIsEditSheetOpen}>
           <SheetContent
-            className={`${DM_Sans_Font.className} bg-[#11140e] border-l border-[#242a1e] text-[#f2f0e8] flex flex-col p-0 sm:max-w-lg w-full`}
+            className="bg-[#11140e] border-l border-[#242a1e] text-[#f2f0e8] flex flex-col p-0 sm:max-w-lg w-full"
           >
             <SheetHeader className="px-6 pt-6 pb-4 border-b border-[#1e2419] bg-[#11140e] text-left">
               <SheetTitle className="text-[#f2f0e8] text-xl font-semibold">

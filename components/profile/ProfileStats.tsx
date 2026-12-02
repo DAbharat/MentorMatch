@@ -1,13 +1,7 @@
 "use client";
 
 import React from "react";
-import { DM_Sans } from "next/font/google";
 import { Star } from "lucide-react";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 type ProfileStatsProps = {
   stats: {
@@ -21,7 +15,7 @@ type ProfileStatsProps = {
 export default function ProfileStats({ stats }: ProfileStatsProps) {
   if (!stats) {
     return (
-      <p className={`text-sm text-[#8a8f80] py-4 ${DM_Sans_Font.className}`}>
+      <p className="text-sm text-[#8a8f80] py-4">
         No stats available for this user.
       </p>
     );
@@ -34,7 +28,7 @@ export default function ProfileStats({ stats }: ProfileStatsProps) {
 
   if (!hasStats) {
     return (
-      <div className={`py-4 ${DM_Sans_Font.className}`}>
+      <div className="py-4">
         <p className="text-sm font-medium text-[#f2f0e8]">
           No completed sessions yet
         </p>
@@ -54,7 +48,7 @@ export default function ProfileStats({ stats }: ProfileStatsProps) {
 
   return (
     <div
-      className={`w-full grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-[#1e2419] border-y border-[#1e2419] ${DM_Sans_Font.className}`}
+      className="w-full grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-[#1e2419] border-y border-[#1e2419]"
     >
       {/* Sessions */}
       <div className="py-5 sm:pr-6">

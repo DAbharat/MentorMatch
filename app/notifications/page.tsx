@@ -2,7 +2,6 @@
 
 import React, { useCallback, useEffect, useState } from "react";
 import { toast } from "sonner";
-import { DM_Sans } from "next/font/google";
 import {
   AlertCircle,
   BellOff,
@@ -29,11 +28,6 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 type Notification = {
   id: string;
@@ -210,7 +204,7 @@ export default function NotificationPage() {
 
   return (
     <div
-      className={`min-h-screen bg-[#090a08] text-[#f2f0e8] selection:bg-[#8fa654]/30 selection:text-[#f2f0e8] py-8 sm:py-10 pb-16 ${DM_Sans_Font.className}`}
+      className="min-h-screen bg-[#090a08] text-[#f2f0e8] selection:bg-[#8fa654]/30 selection:text-[#f2f0e8] py-8 sm:py-10 pb-16"
     >
       <div className="max-w-4xl mx-auto px-4 sm:px-6 space-y-6">
         {/* Page Header */}

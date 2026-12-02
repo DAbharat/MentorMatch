@@ -8,12 +8,6 @@ import { useAuth } from "@/hooks/useAuth";
 import { fetchAllChatsForAUser } from "@/services/messages.service";
 import { LoaderCircle, Search, X } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
-import { DM_Sans } from "next/font/google";
-
-const dmSans = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 export default function ChatPage() {
   const [chats, setChats] = useState<ChatSummary[]>([]);
@@ -59,7 +53,7 @@ export default function ChatPage() {
     : [];
 
   return (
-    <main className={`${dmSans.className} mx-auto min-h-[calc(100dvh-3.5rem)] w-full max-w-3xl px-4 py-8 sm:px-6 md:min-h-[calc(100dvh-4rem)] md:py-10`}>
+    <main className="mx-auto min-h-[calc(100dvh-3.5rem)] w-full max-w-3xl px-4 py-8 sm:px-6 md:min-h-[calc(100dvh-4rem)] md:py-10">
       <header className="mb-7 border-b border-[#242a1e] pb-5">
         <h1 className="text-2xl font-semibold tracking-tight text-[#f2f0e8]">
           Messages

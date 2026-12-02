@@ -6,13 +6,7 @@ import { receivedMentorshipRequests, sentMentorshipRequests } from "@/services/m
 import { fetchAllSessions } from "@/services/session.service"
 import { useEffect, useState } from "react"
 import { toast } from "sonner"
-import { DM_Sans } from "next/font/google"
 import { Session } from "@/types/session"
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "700"],
-  subsets: ["latin"],
-})
 
 type MainFilter = "received" | "sent"
 type StatusFilter = "all" | "pending" | "accepted" | "rejected"
@@ -133,7 +127,7 @@ export default function RequestPage() {
   }
 
   return (
-    <div className={`${DM_Sans_Font.className} min-h-full bg-[#090a08] text-[#f2f0e8]`}>
+    <div className="min-h-full bg-[#090a08] text-[#f2f0e8]">
       <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 md:py-10">
         <header className="flex flex-col gap-5 border-b border-[#1e2419] pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl">

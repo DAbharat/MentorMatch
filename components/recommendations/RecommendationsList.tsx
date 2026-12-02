@@ -2,17 +2,11 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
-import { DM_Sans } from "next/font/google";
 import { fetchRecommendations } from "@/services/recommendation.service";
 import { RecommendedMentor } from "@/types/recommendation";
 import RecommendationCard from "./RecommendationCard";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
-
-const DM_Sans_Font = DM_Sans({
-    weight: ["400", "500", "700"],
-    subsets: ["latin"],
-});
 
 interface RecommendationsListProps {
     limit?: number;
@@ -56,7 +50,7 @@ export default function RecommendationsList({
     // 1. Loading Skeleton State
     if (loading) {
         return (
-            <div className={`space-y-4 ${DM_Sans_Font.className}`} role="status" aria-busy="true">
+            <div className="space-y-4" role="status" aria-busy="true">
                 <p className="text-sm text-[#a8ab9e]">Loading mentor matches...</p>
 
                 <div className="grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3">
@@ -87,7 +81,7 @@ export default function RecommendationsList({
     // 3. Error state
     if (error) {
         return (
-            <div className={`rounded-2xl border border-[#61282d] bg-[#231214] p-5 sm:p-6 ${DM_Sans_Font.className}`} role="alert">
+            <div className="rounded-2xl border border-[#61282d] bg-[#231214] p-5 sm:p-6" role="alert">
                 <h3 className="font-semibold text-[#f4b8bc]">Recommendations are unavailable</h3>
                 <p className="mt-1 text-sm leading-relaxed text-[#f4b8bc]">{error}</p>
                 <Button
@@ -104,7 +98,7 @@ export default function RecommendationsList({
     // 2. Mentee has not set wanted skills yet
     if (!hasWantedSkills) {
         return (
-            <div className={`mx-auto my-6 max-w-2xl rounded-2xl border border-[#242a1e] bg-[#11140e] p-6 sm:p-8 ${DM_Sans_Font.className}`}>
+            <div className="mx-auto my-6 max-w-2xl rounded-2xl border border-[#242a1e] bg-[#11140e] p-6 sm:p-8">
                 <h3 className="text-lg font-semibold text-[#f2f0e8]">
                     Add skills to your profile
                 </h3>
@@ -125,7 +119,7 @@ export default function RecommendationsList({
     // 4. No mentors found matching skills
     if (mentors.length === 0) {
         return (
-            <div className={`rounded-2xl border border-[#242a1e] bg-[#11140e] p-6 ${DM_Sans_Font.className}`}>
+            <div className="rounded-2xl border border-[#242a1e] bg-[#11140e] p-6">
                 <h3 className="text-sm font-semibold text-[#f2f0e8]">No matching mentors right now</h3>
                 <p className="mt-1 text-sm leading-relaxed text-[#a8ab9e]">
                     Try changing your learning skills or search for a different skill.
@@ -139,7 +133,7 @@ export default function RecommendationsList({
 
     // 5. Success state: Grid of Recommended Mentors
     return (
-        <section className={`space-y-4 ${DM_Sans_Font.className}`}>
+        <section className="space-y-4">
             <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
                 <div>
                     <h2 className="text-lg sm:text-xl font-semibold tracking-tight text-[#f2f0e8]">

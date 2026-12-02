@@ -5,7 +5,6 @@ import React, { useState, useEffect } from "react"
 import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/retroui/Button"
-import { DM_Sans } from "next/font/google"
 import { MessageCircleMore, X, Check, LogIn, CircleDot } from "lucide-react"
 import {
   AlertDialog,
@@ -25,11 +24,6 @@ import { createFeedback } from "@/services/feedback.service"
 import FeedbackForm from "../feedback/FeedbackForm"
 import { Session } from "@/types/session"
 import { useAuth } from "@/hooks/useAuth"
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "700"],
-  subsets: ["latin"],
-})
 
 type SessionsListProps = {
   sessions: Session[]
@@ -401,7 +395,7 @@ export default function SessionsList({
   const feedbackSession = sessions.find((session) => session.id === feedbackSessionId)
 
   return (
-    <div className={`${DM_Sans_Font.className} min-h-screen bg-[#090a08] text-[#f2f0e8]`}>
+    <div className="min-h-screen bg-[#090a08] text-[#f2f0e8]">
       <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">
         <header className="flex flex-col gap-5 border-b border-[#1e2419] pb-6 sm:flex-row sm:items-end sm:justify-between">
           <div className="max-w-2xl">

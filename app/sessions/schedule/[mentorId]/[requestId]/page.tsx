@@ -7,12 +7,6 @@ import { toast } from "sonner"
 import { createSession } from "@/services/session.service"
 import { fetchUserById, fetchMyProfile } from "@/services/profile.service"
 import { getMentorshipRequestById } from "@/services/mentorship-request.service"
-import { DM_Sans } from "next/font/google"
-
-const DM_Sans_Font = DM_Sans({
-    weight: ["400", "500", "700"],
-    subsets: ["latin"],
-})
 
 type MentorInfo = {
     id: string
@@ -135,7 +129,7 @@ export default function ScheduleSessionPage({ params }: PageProps) {
     if (!mentor) {
         return (
             <div className="flex items-center justify-center min-h-screen">
-                <p className={`${DM_Sans_Font.className} text-muted-foreground`}>Loading...</p>
+                <p className="text-muted-foreground">Loading...</p>
             </div>
         )
     }

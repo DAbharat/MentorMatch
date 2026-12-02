@@ -34,7 +34,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${DM_Sans_Font.className} antialiased`}
+        className={`${DM_Sans_Font.className} ${DM_Sans_Font.variable} ${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <TooltipProvider>
           <RootLayoutClient>{children}</RootLayoutClient>

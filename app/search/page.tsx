@@ -2,14 +2,8 @@
 import ProfileCard from "@/components/profile/ProfileCard";
 import searchService from "@/services/search.service";
 import React, { use, useEffect, useState } from "react";
-import { DM_Sans } from 'next/font/google';
 import { Separator } from "@/components/ui/separator";
 import { useRouter } from "next/navigation";
-
-const DM_Sans_Font = DM_Sans({
-    weight: ["400", "500", "700"],
-    subsets: ["latin"],
-})
 
 export default function SearchPage({
     searchParams,
@@ -48,15 +42,15 @@ export default function SearchPage({
     }, [params.name, params.skill]);
 
     if (loading) {
-        return <div className={`p-6 ${DM_Sans_Font.className}`}>Loading...</div>
+        return <div className="p-6">Loading...</div>
     }
 
     if (error) {
-        return <div className={`p-6 text-red-500 ${DM_Sans_Font.className}`}>Error: {error}</div>
+        return <div className="p-6 text-red-500">Error: {error}</div>
     }
 
     return (
-    <div className={`${DM_Sans_Font.className} bg-[#0b090a] min-h-screen`}>
+    <div className="bg-[#0b090a] min-h-screen">
 
       {/* Content Section */}
       <div className="p-8">

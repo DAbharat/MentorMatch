@@ -22,12 +22,6 @@ import {
   type FormEvent,
 } from "react";
 import { toast } from "sonner";
-import { DM_Sans } from "next/font/google";
-
-const dmSans = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 export default function ChatRoomPage() {
   const params = useParams<{ id: string }>();
@@ -176,7 +170,7 @@ export default function ChatRoomPage() {
 
   if (authLoading || chatsLoading) {
     return (
-      <main className={`${dmSans.className} flex min-h-[calc(100dvh-3.5rem)] items-center justify-center gap-3 text-sm text-[#a8ab9e] md:min-h-[calc(100dvh-4rem)]`}>
+      <main className="flex min-h-[calc(100dvh-3.5rem)] items-center justify-center gap-3 text-sm text-[#a8ab9e] md:min-h-[calc(100dvh-4rem)]">
         <LoaderCircle
           className="h-4 w-4 animate-spin motion-reduce:animate-none"
           aria-hidden="true"
@@ -188,7 +182,7 @@ export default function ChatRoomPage() {
 
   if (!userId) {
     return (
-      <main className={`${dmSans.className} flex min-h-[calc(100dvh-3.5rem)] items-center justify-center text-sm text-[#a8ab9e] md:min-h-[calc(100dvh-4rem)]`}>
+      <main className="flex min-h-[calc(100dvh-3.5rem)] items-center justify-center text-sm text-[#a8ab9e] md:min-h-[calc(100dvh-4rem)]">
         Sign in to view this conversation.
       </main>
     );
@@ -196,7 +190,7 @@ export default function ChatRoomPage() {
 
   if (chatsError) {
     return (
-      <main className={`${dmSans.className} flex min-h-[calc(100dvh-3.5rem)] flex-col items-center justify-center gap-3 px-4 text-center md:min-h-[calc(100dvh-4rem)]`}>
+      <main className="flex min-h-[calc(100dvh-3.5rem)] flex-col items-center justify-center gap-3 px-4 text-center md:min-h-[calc(100dvh-4rem)]">
         <h1 className="text-lg font-semibold text-[#f2f0e8]">
           Couldn&apos;t load conversations.
         </h1>
@@ -214,7 +208,7 @@ export default function ChatRoomPage() {
 
   if (!currentChat || !otherUser) {
     return (
-      <main className={`${dmSans.className} flex min-h-[calc(100dvh-3.5rem)] flex-col items-center justify-center gap-3 px-4 text-center md:min-h-[calc(100dvh-4rem)]`}>
+      <main className="flex min-h-[calc(100dvh-3.5rem)] flex-col items-center justify-center gap-3 px-4 text-center md:min-h-[calc(100dvh-4rem)]">
         <h1 className="text-lg font-semibold text-[#f2f0e8]">
           Conversation not found
         </h1>
@@ -233,7 +227,7 @@ export default function ChatRoomPage() {
   }
 
   return (
-    <main className={`${dmSans.className} h-[calc(100dvh-3.5rem)] w-full px-0 pb-0 md:h-[calc(100dvh-4rem)] sm:px-3 sm:pb-3 lg:px-4`}>
+    <main className="h-[calc(100dvh-3.5rem)] w-full px-0 pb-0 md:h-[calc(100dvh-4rem)] sm:px-3 sm:pb-3 lg:px-4">
       <div className="mx-auto flex h-full w-full max-w-6xl flex-col">
         <ChatRoom
           roomName={otherUser.name}

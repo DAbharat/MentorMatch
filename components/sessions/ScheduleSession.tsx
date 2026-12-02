@@ -5,12 +5,6 @@ import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Label } from "@/components/ui/label"
 import { Input } from "@/components/ui/input"
-import { DM_Sans } from "next/font/google"
-
-const DM_Sans_Font = DM_Sans({
-    weight: ["400", "500", "700"],
-    subsets: ["latin"],
-})
 
 type MentorInfo = {
     id: string
@@ -56,7 +50,7 @@ export default function ScheduleSession({
 
     if (loading) {
         return (
-            <div className={`${DM_Sans_Font.className} flex min-h-[calc(100dvh-3.5rem)] items-center justify-center bg-[#090a08] px-4 md:min-h-[calc(100dvh-4rem)]`} role="status" aria-live="polite">
+            <div className="flex min-h-[calc(100dvh-3.5rem)] items-center justify-center bg-[#090a08] px-4 md:min-h-[calc(100dvh-4rem)]" role="status" aria-live="polite">
                 <p className="text-sm text-[#a8ab9e]">Loading session details...</p>
             </div>
         )
@@ -67,7 +61,7 @@ export default function ScheduleSession({
     const minDateString = minDate.toISOString().slice(0, 16)
 
     return (
-        <div className={`${DM_Sans_Font.className} flex min-h-[calc(100dvh-3.5rem)] w-full items-center justify-center bg-[#090a08] px-4 py-4 md:min-h-[calc(100dvh-4rem)] sm:py-6`}>
+        <div className="flex min-h-[calc(100dvh-3.5rem)] w-full items-center justify-center bg-[#090a08] px-4 py-4 md:min-h-[calc(100dvh-4rem)] sm:py-6">
             <Card className="w-full max-w-2xl rounded-2xl border border-[#242a1e] bg-[#11140e] p-4 sm:p-5 md:p-6">
                 <div className="space-y-1">
                     <h1 className="text-xl font-semibold tracking-tight text-[#f2f0e8] sm:text-2xl">

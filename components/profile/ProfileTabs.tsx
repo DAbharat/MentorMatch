@@ -4,12 +4,6 @@ import { useRef, useState, type KeyboardEvent } from "react";
 import ProfileStats from "@/components/profile/ProfileStats";
 import ProfileSkills from "@/components/profile/ProfileSkills";
 import ProfileFeedback from "@/components/profile/ProfileFeedback";
-import { DM_Sans } from "next/font/google";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 type ProfileTabsProps = {
   stats: {
@@ -86,7 +80,7 @@ export default function ProfileTabs({
 
   return (
     <section
-      className={`w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pb-12 ${DM_Sans_Font.className}`}
+      className="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-6 pb-12"
     >
       <div
         role="tablist"

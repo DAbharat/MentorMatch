@@ -1,12 +1,6 @@
 "use client";
 
 import React from "react";
-import { DM_Sans } from "next/font/google";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-});
 
 type Skill = {
   id: string;
@@ -26,7 +20,7 @@ export default function ProfileSkills({
 }: ProfileSkillsProps) {
   return (
     <div
-      className={`w-full grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12 ${DM_Sans_Font.className}`}
+      className="w-full grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12"
     >
       {/* Skills Offered */}
       <div>

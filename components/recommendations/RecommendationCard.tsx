@@ -1,15 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { DM_Sans } from "next/font/google";
 import { Star, Video, TrendingUp } from "lucide-react";
 import { RecommendedMentor } from "@/types/recommendation";
 import { Badge } from "@/components/ui/badge";
-
-const DM_Sans_Font = DM_Sans({
-    weight: ["400", "500", "700"],
-    subsets: ["latin"],
-});
 
 interface RecommendationCardProps {
     mentor: RecommendedMentor;
@@ -23,7 +17,7 @@ export default function RecommendationCard({ mentor }: RecommendationCardProps) 
         <Link
             href={`/profile/${mentor.id}`}
             aria-label={`View ${mentor.name}'s profile`}
-            className={`group flex min-w-0 flex-col justify-between gap-5 rounded-2xl border border-[#242a1e] bg-[#11140e] p-5 transition-colors hover:border-[#4d5c33] hover:bg-[#141811] active:bg-[#1b2116] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8fa654] ${DM_Sans_Font.className}`}
+            className="group flex min-w-0 flex-col justify-between gap-5 rounded-2xl border border-[#242a1e] bg-[#11140e] p-5 transition-colors hover:border-[#4d5c33] hover:bg-[#141811] active:bg-[#1b2116] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8fa654]"
         >
             <div>
                 {/* Header: Avatar, Name & Match Score Badge */}

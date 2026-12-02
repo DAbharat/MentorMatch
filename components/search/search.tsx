@@ -3,12 +3,6 @@
 import React, { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search, X } from "lucide-react";
-import { DM_Sans } from "next/font/google";
-
-const DM_Sans_Font = DM_Sans({
-  weight: ["400", "500", "700"],
-  subsets: ["latin"],
-});
 
 interface SearchBarProps {
   onClose?: () => void;
@@ -27,7 +21,7 @@ export default function SearchBar({ onClose }: SearchBarProps) {
   };
 
   return (
-    <div className={`w-full ${DM_Sans_Font.className}`}>
+    <div className="w-full">
       <div className="relative">
         <Search className="pointer-events-none absolute left-3 top-1/2 z-10 h-4 w-4 -translate-y-1/2 text-[#8e9484] sm:left-3.5" />
         <input
